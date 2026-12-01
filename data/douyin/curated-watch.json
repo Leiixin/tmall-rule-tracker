@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-11-30T09:36:22.536Z",
+  "lastCheckedAt": "2026-12-01T17:09:26.221Z",
   "autoPublishVersion": 12,
   "recentAutoPublish": {
     "at": "2026-07-04T04:51:33.931Z",
@@ -21,13 +21,14 @@
       "lastSyncedAt": "2026-06-04T01:59:11.693Z"
     },
     "dy-rule-gehu-publish": {
-      "status": "ok",
-      "message": "no change",
+      "status": "changed",
+      "message": "contentHash changed",
       "ruleTitle": "【个护家清】商品发布细则",
       "platformModifiedAt": "2021-08-19T05:53:01.000Z",
-      "contentHash": "f041f44618ec74df",
+      "contentHash": "4e5596e692e1ff57",
       "bodyPublicationFingerprint": "",
-      "lastSyncedAt": "2026-06-06T05:03:22.239Z"
+      "lastSyncedAt": "2026-06-06T05:03:22.239Z",
+      "detectedAt": "2026-12-01T17:09:26.221Z"
     },
     "dy-rule-101936": {
       "status": "ok",
@@ -84,13 +85,15 @@
       "lastSyncedAt": "2026-07-04T04:51:33.931Z"
     },
     "dy-rule-aHwHGWzbmk88": {
-      "status": "ok",
-      "message": "no change",
+      "status": "changed",
+      "message": "LLM publish failed: Request failed with status code 402",
       "ruleTitle": "【商家-缺货/无货】实施细则",
       "platformModifiedAt": "2026-03-31T17:07:30.000Z",
-      "contentHash": "27f7e72a7f87b83b",
+      "contentHash": "456be118903f0102",
       "bodyPublicationFingerprint": "",
-      "lastSyncedAt": "2026-05-22T12:00:00.000Z"
+      "lastSyncedAt": "2026-05-22T12:00:00.000Z",
+      "detectedAt": "2026-12-01T17:09:26.221Z",
+      "insightsGeneratedAt": null
     },
     "dy-rule-aHwHroCPheig": {
       "status": "ok",
@@ -111,19 +114,21 @@
       "lastSyncedAt": "2026-06-25T05:20:43.579Z"
     },
     "dy-rule-aHwH9wK4JyWJ": {
-      "status": "ok",
-      "message": "no change",
+      "status": "changed",
+      "message": "LLM publish failed: Request failed with status code 402",
       "ruleTitle": "【商家-欺诈发货】实施细则",
-      "platformModifiedAt": "2026-10-15T03:27:47.000Z",
-      "contentHash": "406c0b661e4f4ed9",
+      "platformModifiedAt": "2026-11-30T09:37:52.000Z",
+      "contentHash": "0a271d2dd4b04d20",
       "bodyPublicationFingerprint": "",
-      "lastSyncedAt": "2026-05-22T12:00:00.000Z"
+      "lastSyncedAt": "2026-05-22T12:00:00.000Z",
+      "detectedAt": "2026-12-01T17:09:26.221Z",
+      "insightsGeneratedAt": null
     }
   },
   "summary": {
     "checked": 12,
-    "changed": 0,
-    "errors": 0,
+    "changed": 3,
+    "errors": 2,
     "published": 0,
     "synced": 0,
     "insightsGenerated": 0,
