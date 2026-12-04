@@ -1,23 +1,23 @@
 ﻿{
-  "lastFetchTime": "2026-12-02T22:28:48.048Z",
-  "fetchCount": 275,
+  "lastFetchTime": "2026-12-04T01:49:24.471Z",
+  "fetchCount": 276,
   "totalRules": 120,
   "newRulesCount": 120,
   "sources": {
     "天猫规则中心（MTOP）": {
       "status": "online",
-      "lastCheck": "2026-12-02T22:28:48.048Z",
+      "lastCheck": "2026-12-04T01:49:24.471Z",
       "count": 120
     },
     "天猫规则频道（网页）": {
       "status": "skipped",
-      "lastCheck": "2026-12-02T22:28:48.048Z",
+      "lastCheck": "2026-12-04T01:49:24.471Z",
       "count": 0,
       "message": "MTOP 已满足阈值，本次未执行网页抓取"
     },
     "天猫规则中心（网页）": {
       "status": "skipped",
-      "lastCheck": "2026-12-02T22:28:48.048Z",
+      "lastCheck": "2026-12-04T01:49:24.471Z",
       "count": 0,
       "message": "MTOP 已满足阈值，本次未执行网页抓取"
     }
