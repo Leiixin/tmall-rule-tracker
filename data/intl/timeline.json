@@ -1,6 +1,11 @@
 ﻿{
-  "lastUpdated": "2026-12-24T07:08:44.722Z",
+  "lastUpdated": "2026-12-25T07:29:43.267Z",
   "items": [
+    {
+      "date": "12-25",
+      "text": "商品类目目录",
+      "link": "https://rule.tmall.hk/?type=detail&ruleId=20011339&cId=64005"
+    },
     {
       "date": "12-23",
       "text": "淘宝平台三包有效期目录",
@@ -75,11 +80,6 @@
       "date": "11-25",
       "text": "关于变更《淘宝网超时说明》的公示通知",
       "link": "https://rule.tmall.hk/?type=detail&ruleId=20011207&cId=81"
-    },
-    {
-      "date": "11-25",
-      "text": "关于变更《淘宝网“极有家严选”市场管理规范》、《极有家严选商品标准》的公示通知",
-      "link": "https://rule.tmall.hk/?type=detail&ruleId=20011206&cId=81"
     }
   ]
 }
