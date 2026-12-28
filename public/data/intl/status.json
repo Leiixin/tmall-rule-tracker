@@ -1,23 +1,23 @@
 ﻿{
-  "lastFetchTime": "2026-12-27T06:55:00.981Z",
-  "fetchCount": 214,
+  "lastFetchTime": "2026-12-28T07:51:17.180Z",
+  "fetchCount": 215,
   "totalRules": 120,
   "newRulesCount": 120,
   "sources": {
     "天猫国际（rule.tmall.hk / MTOP）": {
       "status": "online",
-      "lastCheck": "2026-12-27T06:55:00.981Z",
+      "lastCheck": "2026-12-28T07:51:17.180Z",
       "count": 120
     },
     "天猫国际（规则公示 / MTOP）": {
       "status": "error",
-      "lastCheck": "2026-12-27T06:55:00.981Z",
+      "lastCheck": "2026-12-28T07:51:17.180Z",
       "count": 0,
       "message": "未获取到公示栏规则"
     },
     "天猫国际规则中心（网页）": {
       "status": "skipped",
-      "lastCheck": "2026-12-27T06:55:00.981Z",
+      "lastCheck": "2026-12-28T07:51:17.180Z",
       "count": 0,
       "message": "MTOP 已满足阈值，本次未执行网页抓取"
     }
