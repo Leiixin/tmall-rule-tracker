@@ -1,17 +1,17 @@
 ﻿{
-  "lastFetchTime": "2027-01-01T07:57:56.177Z",
-  "fetchCount": 219,
-  "totalRules": 791,
-  "newRulesCount": 791,
+  "lastFetchTime": "2027-01-02T07:36:36.823Z",
+  "fetchCount": 220,
+  "totalRules": 792,
+  "newRulesCount": 792,
   "sources": {
     "抖音电商规则中心": {
       "status": "online",
-      "lastCheck": "2027-01-01T07:57:56.177Z",
-      "count": 791
+      "lastCheck": "2027-01-02T07:36:36.823Z",
+      "count": 792
     },
     "规则中心网页（兜底）": {
       "status": "error",
-      "lastCheck": "2027-01-01T07:57:56.177Z",
+      "lastCheck": "2027-01-02T07:36:36.823Z",
       "count": 0,
       "message": "未获取到规则"
     }
